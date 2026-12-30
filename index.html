@@ -278,7 +278,7 @@
     .hero-layout { display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(40px,5vw,80px);align-items:center; }
     .hero-details { display:grid;gap:8px;font-size:19px;font-weight:500;color:var(--ink2); }
     .culture-photo { margin:0;min-width:0; }
-    .culture-photo img { display:block;width:100%;height:auto;aspect-ratio: 3 / 2;object-fit:contain;background:var(--surface);border-radius:4px; }
+    .culture-photo img { display:block;width:100%;height:auto;object-fit:contain;background:transparent;border-radius:0; }
     .culture-photo figcaption { margin-top:12px;color:var(--ink2);font-size:19px; }
     .culture-band { padding:56px 0; }
     .culture-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px; }
@@ -295,9 +295,9 @@
     .btn-primary,.btn-text { font-size:20px; }
     .s-label { font-size:17px;letter-spacing:.07em; }
     .hero-layout { max-width:1280px;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,4vw,64px); }
-    .hero-photo img { aspect-ratio:auto; width:100%;height:auto; border-radius:12px; }
+    .hero-photo img { aspect-ratio:auto; width:100%;height:auto; border-radius:0;background:transparent; }
     .benefits-intro { display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center; }
-    .benefits-intro img { aspect-ratio:auto;width:100%;height:auto;border-radius:12px; }
+    .benefits-intro img { aspect-ratio:auto;width:100%;height:auto;border-radius:0;background:transparent; }
     .card h3,.a-card h3 {font-weight:600;}
     .f-field {font-size:20px;}
     .f-label {font-size:19px;}
@@ -370,7 +370,7 @@
       <div class="hero-details"><p>✓ 30-minute free trial</p><p>Online worldwide · In person in Melbourne</p></div>
     </div>
     <figure class="fade-up culture-photo hero-photo">
-      <img src="korean-palace-illustration.webp" alt="Korean-inspired illustration featuring traditional palace architecture, spring flowers, mountains and a taegeuk fan" width="1448" height="1086" fetchpriority="high" />
+      <img src="korean-palace-cutout.webp" alt="Korean-inspired illustration featuring traditional palace architecture, spring flowers, mountains and a taegeuk fan" width="1100" height="733" fetchpriority="high" />
     </figure>
   </div>
 </section>
@@ -386,7 +386,7 @@
       <h2 style="font-size:clamp(36px,5vw,54px); line-height:1.1;">Real results.<br/>Real progress.</h2>
       <div class="rule"></div>
       <p style="font-size:20px; line-height:1.8; color:var(--ink2);">Clear explanations, structured practice and encouragement to help you read, write, listen and speak Korean with confidence.</p>
-    </div><figure class="culture-photo"><img src="korean-culture-illustration.webp" alt="Illustration of traditional Korean hanbok and cultural objects" width="1448" height="1086" loading="lazy" /></figure></div>
+    </div><figure class="culture-photo"><img src="korean-culture-cutout.webp" alt="Illustration of traditional Korean hanbok and cultural objects" width="1100" height="733" loading="lazy" /></figure></div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
@@ -446,7 +446,7 @@
             <div style="border-top:1px solid rgba(255,255,255,.25);padding-top:30px;display:grid;gap:24px;">
               <div><p style="font-size:24px;font-weight:600;line-height:1.45;color:#fff;margin-bottom:5px;">Master of Education</p><p style="font-size:21px;line-height:1.6;color:#e0e7f0;">Hanyang University · Seoul, South Korea</p></div>
               <div><p style="font-size:24px;font-weight:600;line-height:1.45;color:#fff;margin-bottom:5px;">8+ Years of Teaching Experience</p><p style="font-size:21px;line-height:1.6;color:#e0e7f0;">South Korea and Melbourne, Australia</p></div>
-              <div><p style="font-size:24px;font-weight:600;line-height:1.5;color:#fff;">Korean Secondary School English Teaching Licence</p></div>
+              <div><p style="font-size:24px;font-weight:600;line-height:1.5;color:#fff;">Secondary School Teaching Licence (South Korea)</p></div>
             </div>
           </div>
         </div>
